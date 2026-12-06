@@ -2,7 +2,7 @@
 
 AI Infrastructure Curriculum · Level 55 · [learning](https://github.com/ai-infra-curriculum/ai-infra-senior-architect-learning) · [solutions](https://github.com/ai-infra-curriculum/ai-infra-senior-architect-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -19,11 +19,11 @@ _Generated 2026-11-29 by `aicg org completeness`._
 | `mod-402-executive-leadership` | ✅ Complete | 3,157 | 1 | 5 | ✓ | 5/5 |
 | `mod-403-enterprise-governance` | ✅ Complete | 4,606 | 1 | 5 | ✓ | 5/5 |
 | `mod-404-innovation-rd` | ✅ Complete | 5,092 | 1 | 5 | ✓ | 5/5 |
-| `mod-405-responsible-ai` | ✅ Complete | 6,556 | 1 | 5 | ✓ | 5/5 |
-| `mod-406-global-infrastructure` | ✅ Complete | 8,662 | 1 | 5 | ✓ | 5/5 |
+| `mod-405-responsible-ai` | ✅ Complete | 6,996 | 1 | 5 | ✓ | 5/5 |
+| `mod-406-global-infrastructure` | ✅ Complete | 9,089 | 1 | 5 | ✓ | 5/5 |
 | `mod-407-strategic-partnerships` | ✅ Complete | 10,072 | 1 | 5 | ✓ | 5/5 |
-| `mod-408-ma-due-diligence` | ✅ Complete | 11,120 | 1 | 5 | ✓ | 5/5 |
-| `mod-409-thought-leadership` | ✅ Complete | 11,774 | 1 | 5 | ✓ | 5/5 |
+| `mod-408-ma-due-diligence` | ✅ Complete | 10,978 | 1 | 5 | ✓ | 5/5 |
+| `mod-409-thought-leadership` | ✅ Complete | 11,465 | 1 | 5 | ✓ | 5/5 |
 | `mod-410-future-of-ai-infra` | ✅ Complete | 13,721 | 1 | 5 | ✓ | 5/5 |
 
 ## How this is calculated
