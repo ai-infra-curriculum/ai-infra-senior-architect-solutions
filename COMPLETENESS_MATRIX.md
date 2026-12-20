@@ -2,7 +2,7 @@
 
 AI Infrastructure Curriculum · Level 55 · [learning](https://github.com/ai-infra-curriculum/ai-infra-senior-architect-learning) · [solutions](https://github.com/ai-infra-curriculum/ai-infra-senior-architect-solutions)
 
-_Generated 2026-12-13 by `aicg org completeness`._
+_Generated 2026-12-20 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -17,7 +17,7 @@ _Generated 2026-12-13 by `aicg org completeness`._
 |---|---|---|---|---|---|---|
 | `mod-401-enterprise-ai-strategy` | ✅ Complete | 5,188 | 1 | 5 | ✓ | 5/5 |
 | `mod-402-executive-leadership` | ✅ Complete | 3,157 | 1 | 5 | ✓ | 5/5 |
-| `mod-403-enterprise-governance` | ✅ Complete | 4,606 | 1 | 5 | ✓ | 5/5 |
+| `mod-403-enterprise-governance` | ✅ Complete | 4,721 | 1 | 5 | ✓ | 5/5 |
 | `mod-404-innovation-rd` | ✅ Complete | 5,328 | 1 | 5 | ✓ | 5/5 |
 | `mod-405-responsible-ai` | ✅ Complete | 6,996 | 1 | 5 | ✓ | 5/5 |
 | `mod-406-global-infrastructure` | ✅ Complete | 9,089 | 1 | 5 | ✓ | 5/5 |
